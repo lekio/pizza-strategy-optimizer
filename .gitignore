@@ -1,0 +1,11 @@
+# Ignore everything by default
+*
+
+# Allow essential project files
+!/.gitignore
+!/LICENSE
+!/README.md
+!/go.mod
+!/picker.go
+!/tastes.go
+!/pizzeria_demo.go
